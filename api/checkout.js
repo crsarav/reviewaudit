@@ -16,7 +16,7 @@ export default async function handler(req, res) {
     const priceId = process.env.STRIPE_PRICE_ID;
     if (!priceId) return res.status(500).json({ error: 'Stripe price not configured' });
 
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://reviews.talonica.com';
+    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://reviewaudit.talonica.com';
 
     const session = await stripe.checkout.sessions.create({
       mode: 'subscription',

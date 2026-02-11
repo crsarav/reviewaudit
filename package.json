@@ -1,7 +1,7 @@
 {
   "name": "reviewaudit",
   "version": "1.0.0",
-  "description": "Free Google Review Audit for Contractors — reviews.talonica.com",
+  "description": "Free Google Review Audit for Contractors — reviewaudit.talonica.com",
   "private": true,
   "type": "module",
   "scripts": {
